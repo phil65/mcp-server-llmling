@@ -1,5 +1,10 @@
 # mcp-server-llmling
 
+> [!WARNING]
+> **No longer maintained (archived December 2026).** For an MCP server defined in YAML, use
+> [agentpool](https://github.com/phil65/agentpool) (`agentpool serve-mcp config.yml`), which also
+> serves prompts and skills. Existing releases stay on PyPI.
+
 [![PyPI License](https://img.shields.io/pypi/l/mcp-server-llmling.svg)](https://pypi.org/project/mcp-server-llmling/)
 [![Package status](https://img.shields.io/pypi/status/mcp-server-llmling.svg)](https://pypi.org/project/mcp-server-llmling/)
 [![Monthly downloads](https://img.shields.io/pypi/dm/mcp-server-llmling.svg)](https://pypi.org/project/mcp-server-llmling/)
